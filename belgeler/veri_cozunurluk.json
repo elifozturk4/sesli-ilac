@@ -1,0 +1,79 @@
+{
+ "BarBeR_Dataset_v02.zip": {
+  "goruntu": 8748,
+  "kip": {
+   "RGB": 8747,
+   "L": 1
+  },
+  "bicim": {
+   "JPEG": 8748
+  },
+  "farkli_boyut": 1099,
+  "en_sik": [
+   [
+    2592,
+    1944,
+    1053
+   ],
+   [
+    1600,
+    1200,
+    718
+   ],
+   [
+    2560,
+    1440,
+    505
+   ],
+   [
+    480,
+    640,
+    482
+   ],
+   [
+    1108,
+    1478,
+    423
+   ]
+  ],
+  "mp_en_az": 0.03,
+  "mp_ortanca": 1.92,
+  "mp_en_cok": 24.06,
+  "genislik": [
+   141,
+   5984
+  ],
+  "yukseklik": [
+   200,
+   6360
+  ]
+ },
+ "MedicineBoxes.v1i.yolov8.zip": {
+  "goruntu": 2859,
+  "kip": {
+   "RGB": 2859
+  },
+  "bicim": {
+   "JPEG": 2859
+  },
+  "farkli_boyut": 1,
+  "en_sik": [
+   [
+    600,
+    600,
+    2859
+   ]
+  ],
+  "mp_en_az": 0.36,
+  "mp_ortanca": 0.36,
+  "mp_en_cok": 0.36,
+  "genislik": [
+   600,
+   600
+  ],
+  "yukseklik": [
+   600,
+   600
+  ]
+ }
+}

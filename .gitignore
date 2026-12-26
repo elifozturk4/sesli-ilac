@@ -1,0 +1,30 @@
+build/
+.gradle/
+.kotlin/
+local.properties
+__pycache__/
+*.pt
+*.onnx
+*.apk
+*.jks
+*.keystore
+
+# Kişisel fotoğraflar, veri seti görüntüleri, eğitim çıktıları
+test-fotograflari/
+egitim/v6/benim/
+belgeler/v6-sonuclari/*
+!belgeler/v6-sonuclari/ozet.json
+!belgeler/v6-sonuclari/yanlis_alarm.csv
+
+# Yerel notlar ve teslim belgeleri (öğrenci numarası içerir)
+belgeler/devir.md
+belgeler/gelistirme_gunlugu.md
+belgeler/degistirilecekler.md
+belgeler/notlar/
+belgeler/*.pdf
+sunum/*.docx
+sunum/cerceve_ornek.png
+sunum/rapor_uretici/
+
+.pytest_cache/
+.ruff_cache/

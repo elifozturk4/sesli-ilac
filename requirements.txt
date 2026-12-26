@@ -1,0 +1,4 @@
+# Yalnız veri hazırlama, ilaç listesi ve testler için. Model eğitimi Kaggle'da yapılır.
+pytest>=8
+Pillow>=10
+openpyxl>=3.1

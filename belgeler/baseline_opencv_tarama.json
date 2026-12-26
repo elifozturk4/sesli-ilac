@@ -1,0 +1,128 @@
+[
+ {
+  "canny": 20,
+  "min_alan": 0.03,
+  "mod": 0,
+  "ilac": 14,
+  "yanlis": 42
+ },
+ {
+  "canny": 20,
+  "min_alan": 0.03,
+  "mod": 1,
+  "ilac": 12,
+  "yanlis": 33
+ },
+ {
+  "canny": 20,
+  "min_alan": 0.03,
+  "mod": 2,
+  "ilac": 14,
+  "yanlis": 56
+ },
+ {
+  "canny": 20,
+  "min_alan": 0.08,
+  "mod": 0,
+  "ilac": 3,
+  "yanlis": 36
+ },
+ {
+  "canny": 20,
+  "min_alan": 0.08,
+  "mod": 1,
+  "ilac": 3,
+  "yanlis": 31
+ },
+ {
+  "canny": 20,
+  "min_alan": 0.08,
+  "mod": 2,
+  "ilac": 4,
+  "yanlis": 48
+ },
+ {
+  "canny": 20,
+  "min_alan": 0.15,
+  "mod": 0,
+  "ilac": 0,
+  "yanlis": 27
+ },
+ {
+  "canny": 20,
+  "min_alan": 0.15,
+  "mod": 1,
+  "ilac": 0,
+  "yanlis": 26
+ },
+ {
+  "canny": 20,
+  "min_alan": 0.15,
+  "mod": 2,
+  "ilac": 0,
+  "yanlis": 38
+ },
+ {
+  "canny": 50,
+  "min_alan": 0.03,
+  "mod": 0,
+  "ilac": 6,
+  "yanlis": 27
+ },
+ {
+  "canny": 50,
+  "min_alan": 0.03,
+  "mod": 1,
+  "ilac": 5,
+  "yanlis": 20
+ },
+ {
+  "canny": 50,
+  "min_alan": 0.03,
+  "mod": 2,
+  "ilac": 6,
+  "yanlis": 37
+ },
+ {
+  "canny": 50,
+  "min_alan": 0.08,
+  "mod": 0,
+  "ilac": 0,
+  "yanlis": 19
+ },
+ {
+  "canny": 50,
+  "min_alan": 0.08,
+  "mod": 1,
+  "ilac": 0,
+  "yanlis": 14
+ },
+ {
+  "canny": 50,
+  "min_alan": 0.08,
+  "mod": 2,
+  "ilac": 0,
+  "yanlis": 22
+ },
+ {
+  "canny": 50,
+  "min_alan": 0.15,
+  "mod": 0,
+  "ilac": 0,
+  "yanlis": 11
+ },
+ {
+  "canny": 50,
+  "min_alan": 0.15,
+  "mod": 1,
+  "ilac": 0,
+  "yanlis": 10
+ },
+ {
+  "canny": 50,
+  "min_alan": 0.15,
+  "mod": 2,
+  "ilac": 0,
+  "yanlis": 14
+ }
+]

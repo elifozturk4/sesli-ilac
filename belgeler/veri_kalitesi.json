@@ -1,0 +1,24 @@
+{
+ "ilac": {
+  "n": 40,
+  "boyut": "960x1280",
+  "keskinlik_medyan": 292.3,
+  "keskinlik_p10": 60.3,
+  "parlaklik_medyan": 146.5,
+  "karanlik_orani": 0.0,
+  "parlak_orani": 0.0,
+  "kontrast_medyan": 44.2,
+  "mb_medyan": 0.14
+ },
+ "ilac_degil": {
+  "n": 166,
+  "boyut": "960x1280",
+  "keskinlik_medyan": 372.5,
+  "keskinlik_p10": 81.4,
+  "parlaklik_medyan": 147.6,
+  "karanlik_orani": 0.0,
+  "parlak_orani": 0.0,
+  "kontrast_medyan": 44.4,
+  "mb_medyan": 0.16
+ }
+}

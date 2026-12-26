@@ -1,0 +1,95 @@
+{
+  "hiz": "bilgisayar islemcisi, tek goruntu",
+  "modeller": {
+    "yolo11n": {
+      "parametre_milyon": 2.61,
+      "dosya_mb": 5.5,
+      "kutu_testi": {
+        "precision": 0.9162477827737245,
+        "recall": 0.9596505218717101,
+        "mAP50": 0.9669637851358145,
+        "mAP50_95": 0.7375089887264451,
+        "ms_gorsel": 76.1
+      },
+      "karekod_testi": {
+        "precision": 0.9954531029469013,
+        "recall": 0.9518717390508863,
+        "mAP50": 0.9703150721127665,
+        "mAP50_95": 0.8660895167987125,
+        "ms_gorsel": 76.1
+      }
+    },
+    "yolo11s": {
+      "parametre_milyon": 9.43,
+      "dosya_mb": 19.1,
+      "kutu_testi": {
+        "precision": 0.9416148942637887,
+        "recall": 0.9195637501427535,
+        "mAP50": 0.9573557304038468,
+        "mAP50_95": 0.7119355393816116,
+        "ms_gorsel": 142.3
+      },
+      "karekod_testi": {
+        "precision": 0.9948979095592608,
+        "recall": 0.9652173913043478,
+        "mAP50": 0.9690489808674879,
+        "mAP50_95": 0.8919124087652331,
+        "ms_gorsel": 142.3
+      }
+    },
+    "yolo26n": {
+      "parametre_milyon": 2.53,
+      "dosya_mb": 5.4,
+      "kutu_testi": {
+        "precision": 0.9531599163265132,
+        "recall": 0.9254385964912281,
+        "mAP50": 0.9604176337717998,
+        "mAP50_95": 0.7411251801448981,
+        "ms_gorsel": 78.3
+      },
+      "karekod_testi": {
+        "precision": 1.0,
+        "recall": 0.9518313540090032,
+        "mAP50": 0.9689861160029045,
+        "mAP50_95": 0.8680481418559166,
+        "ms_gorsel": 78.3
+      }
+    },
+    "yolov10n": {
+      "parametre_milyon": 2.74,
+      "dosya_mb": 5.8,
+      "kutu_testi": {
+        "precision": 0.936591011665202,
+        "recall": 0.9210526315789473,
+        "mAP50": 0.9628275514992884,
+        "mAP50_95": 0.7158883558259249,
+        "ms_gorsel": 71.6
+      },
+      "karekod_testi": {
+        "precision": 0.9729703541927603,
+        "recall": 0.9390373314530457,
+        "mAP50": 0.9672395401622326,
+        "mAP50_95": 0.8425548576900466,
+        "ms_gorsel": 71.6
+      }
+    },
+    "yolov8n": {
+      "parametre_milyon": 3.14,
+      "dosya_mb": 6.5,
+      "kutu_testi": {
+        "precision": 0.9253385878214623,
+        "recall": 0.9241031866067082,
+        "mAP50": 0.9520945391166057,
+        "mAP50_95": 0.7163241533189761,
+        "ms_gorsel": 69.0
+      },
+      "karekod_testi": {
+        "precision": 0.9863946239402276,
+        "recall": 0.9456617622809612,
+        "mAP50": 0.9631127117627682,
+        "mAP50_95": 0.8745851858323442,
+        "ms_gorsel": 69.0
+      }
+    }
+  }
+}

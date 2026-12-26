@@ -1,0 +1,563 @@
+{
+ "today": "2026-11-16",
+ "drugs": {
+  "8691234567890": {
+   "ad": "ÖRNEK İLAÇ 500 MG 20 TABLET",
+   "grup": "ağrı kesici ve ateş düşürücü"
+  }
+ },
+ "vectors": [
+  {
+   "raws": [
+    "010869123456789021SN0001ABC\u001d17270831\u001d10LOT42A"
+   ],
+   "parsed": [
+    {
+     "fields": {
+      "01": "08691234567890",
+      "21": "SN0001ABC",
+      "17": "270831",
+      "10": "LOT42A"
+     },
+     "error": null,
+     "gtin": "08691234567890"
+    }
+   ],
+   "status": "ok",
+   "messages": [
+    "Karekod okundu.",
+    "İlaç: ÖRNEK İLAÇ 500 MG 20 TABLET.",
+    "İlaç grubu: ağrı kesici ve ateş düşürücü.",
+    "Son kullanma tarihi 31 Ağustos 2027.",
+    "Tarih henüz geçmemiştir.",
+    "Parti numarası L O T 42 A."
+   ]
+  },
+  {
+   "raws": [
+    "(01)08691234567890(21)SN0001ABC(17)270831(10)LOT42A"
+   ],
+   "parsed": [
+    {
+     "fields": {
+      "01": "08691234567890",
+      "21": "SN0001ABC",
+      "17": "270831",
+      "10": "LOT42A"
+     },
+     "error": null,
+     "gtin": "08691234567890"
+    }
+   ],
+   "status": "ok",
+   "messages": [
+    "Karekod okundu.",
+    "İlaç: ÖRNEK İLAÇ 500 MG 20 TABLET.",
+    "İlaç grubu: ağrı kesici ve ateş düşürücü.",
+    "Son kullanma tarihi 31 Ağustos 2027.",
+    "Tarih henüz geçmemiştir.",
+    "Parti numarası L O T 42 A."
+   ]
+  },
+  {
+   "raws": [
+    "]d2010869123456789021SN1\u001d17270831"
+   ],
+   "parsed": [
+    {
+     "fields": {
+      "01": "08691234567890",
+      "21": "SN1",
+      "17": "270831"
+     },
+     "error": null,
+     "gtin": "08691234567890"
+    }
+   ],
+   "status": "ok",
+   "messages": [
+    "Karekod okundu.",
+    "İlaç: ÖRNEK İLAÇ 500 MG 20 TABLET.",
+    "İlaç grubu: ağrı kesici ve ateş düşürücü.",
+    "Son kullanma tarihi 31 Ağustos 2027.",
+    "Tarih henüz geçmemiştir."
+   ]
+  },
+  {
+   "raws": [
+    "\u001d010869123456789017280229\u001d10L1\u001d21S9"
+   ],
+   "parsed": [
+    {
+     "fields": {
+      "01": "08691234567890",
+      "17": "280229",
+      "10": "L1",
+      "21": "S9"
+     },
+     "error": null,
+     "gtin": "08691234567890"
+    }
+   ],
+   "status": "ok",
+   "messages": [
+    "Karekod okundu.",
+    "İlaç: ÖRNEK İLAÇ 500 MG 20 TABLET.",
+    "İlaç grubu: ağrı kesici ve ateş düşürücü.",
+    "Son kullanma tarihi 29 Şubat 2028.",
+    "Tarih henüz geçmemiştir.",
+    "Parti numarası L 1."
+   ]
+  },
+  {
+   "raws": [
+    "010869123456789017270200"
+   ],
+   "parsed": [
+    {
+     "fields": {
+      "01": "08691234567890",
+      "17": "270200"
+     },
+     "error": null,
+     "gtin": "08691234567890"
+    }
+   ],
+   "status": "ok",
+   "messages": [
+    "Karekod okundu.",
+    "İlaç: ÖRNEK İLAÇ 500 MG 20 TABLET.",
+    "İlaç grubu: ağrı kesici ve ateş düşürücü.",
+    "Son kullanma tarihi Şubat 2027.",
+    "Tarih henüz geçmemiştir."
+   ]
+  },
+  {
+   "raws": [
+    "010869123456789017250300\u001d10X1"
+   ],
+   "parsed": [
+    {
+     "fields": {
+      "01": "08691234567890",
+      "17": "250300",
+      "10": "X1"
+     },
+     "error": null,
+     "gtin": "08691234567890"
+    }
+   ],
+   "status": "ok",
+   "messages": [
+    "Karekod okundu.",
+    "İlaç: ÖRNEK İLAÇ 500 MG 20 TABLET.",
+    "İlaç grubu: ağrı kesici ve ateş düşürücü.",
+    "Dikkat! Bu ilacın son kullanma tarihi geçmiş.",
+    "Son kullanma tarihi Mart 2025.",
+    "Parti numarası X 1."
+   ]
+  },
+  {
+   "raws": [
+    "010869123456789017261130"
+   ],
+   "parsed": [
+    {
+     "fields": {
+      "01": "08691234567890",
+      "17": "261130"
+     },
+     "error": null,
+     "gtin": "08691234567890"
+    }
+   ],
+   "status": "ok",
+   "messages": [
+    "Karekod okundu.",
+    "İlaç: ÖRNEK İLAÇ 500 MG 20 TABLET.",
+    "İlaç grubu: ağrı kesici ve ateş düşürücü.",
+    "Son kullanma tarihi 30 Kasım 2026.",
+    "Son kullanma tarihine 14 gün kaldı."
+   ]
+  },
+  {
+   "raws": [
+    "010869123456789017261116"
+   ],
+   "parsed": [
+    {
+     "fields": {
+      "01": "08691234567890",
+      "17": "261116"
+     },
+     "error": null,
+     "gtin": "08691234567890"
+    }
+   ],
+   "status": "ok",
+   "messages": [
+    "Karekod okundu.",
+    "İlaç: ÖRNEK İLAÇ 500 MG 20 TABLET.",
+    "İlaç grubu: ağrı kesici ve ateş düşürücü.",
+    "Son kullanma tarihi 16 Kasım 2026.",
+    "Son kullanma tarihi bugün doluyor."
+   ]
+  },
+  {
+   "raws": [
+    "010869123456789021SN0001ABC17270831"
+   ],
+   "parsed": [
+    {
+     "fields": {
+      "01": "08691234567890",
+      "21": "SN0001ABC",
+      "17": "270831"
+     },
+     "error": null,
+     "gtin": "08691234567890"
+    }
+   ],
+   "status": "ok",
+   "messages": [
+    "Karekod okundu.",
+    "İlaç: ÖRNEK İLAÇ 500 MG 20 TABLET.",
+    "İlaç grubu: ağrı kesici ve ateş düşürücü.",
+    "Son kullanma tarihi 31 Ağustos 2027.",
+    "Tarih henüz geçmemiştir."
+   ]
+  },
+  {
+   "raws": [
+    "010869123456789021SN0001ABC1727083110LOT42A"
+   ],
+   "parsed": [
+    {
+     "fields": {
+      "01": "08691234567890",
+      "21": "SN0001ABC",
+      "17": "270831",
+      "10": "LOT42A"
+     },
+     "error": null,
+     "gtin": "08691234567890"
+    }
+   ],
+   "status": "ok",
+   "messages": [
+    "Karekod okundu.",
+    "İlaç: ÖRNEK İLAÇ 500 MG 20 TABLET.",
+    "İlaç grubu: ağrı kesici ve ateş düşürücü.",
+    "Son kullanma tarihi 31 Ağustos 2027.",
+    "Tarih henüz geçmemiştir.",
+    "Parti numarası L O T 42 A."
+   ]
+  },
+  {
+   "raws": [
+    "010869123456789010LOT42A17270831"
+   ],
+   "parsed": [
+    {
+     "fields": {
+      "01": "08691234567890",
+      "10": "LOT42A",
+      "17": "270831"
+     },
+     "error": null,
+     "gtin": "08691234567890"
+    }
+   ],
+   "status": "ok",
+   "messages": [
+    "Karekod okundu.",
+    "İlaç: ÖRNEK İLAÇ 500 MG 20 TABLET.",
+    "İlaç grubu: ağrı kesici ve ateş düşürücü.",
+    "Son kullanma tarihi 31 Ağustos 2027.",
+    "Tarih henüz geçmemiştir.",
+    "Parti numarası L O T 42 A."
+   ]
+  },
+  {
+   "raws": [
+    "010869123456789121SN0001ABC1727083110LOT42A"
+   ],
+   "parsed": [
+    {
+     "fields": {
+      "01": "08691234567891",
+      "21": "SN0001ABC",
+      "17": "270831",
+      "10": "LOT42A"
+     },
+     "error": null,
+     "gtin": null
+    }
+   ],
+   "status": "not_medicine",
+   "messages": [
+    "Bir karekod bulundu ancak ilaç karekodu olarak okunamadı. Lütfen tekrar deneyin."
+   ]
+  },
+  {
+   "raws": [
+    "010869123456789021XXXXXXXXXXXXXXXXXXXXXXXXX17270831"
+   ],
+   "parsed": [
+    {
+     "fields": {
+      "01": "08691234567890"
+     },
+     "error": "bad_variable_field_21",
+     "gtin": "08691234567890"
+    }
+   ],
+   "status": "no_date",
+   "messages": [
+    "Karekod okundu.",
+    "İlaç: ÖRNEK İLAÇ 500 MG 20 TABLET.",
+    "İlaç grubu: ağrı kesici ve ateş düşürücü.",
+    "Karekod okundu ancak son kullanma tarihi okunamadı. Lütfen tekrar deneyin."
+   ]
+  },
+  {
+   "raws": [
+    "010869123456789117270831"
+   ],
+   "parsed": [
+    {
+     "fields": {
+      "01": "08691234567891",
+      "17": "270831"
+     },
+     "error": null,
+     "gtin": null
+    }
+   ],
+   "status": "not_medicine",
+   "messages": [
+    "Bir karekod bulundu ancak ilaç karekodu olarak okunamadı. Lütfen tekrar deneyin."
+   ]
+  },
+  {
+   "raws": [
+    "010869123456789017271301"
+   ],
+   "parsed": [
+    {
+     "fields": {
+      "01": "08691234567890",
+      "17": "271301"
+     },
+     "error": null,
+     "gtin": "08691234567890"
+    }
+   ],
+   "status": "no_date",
+   "messages": [
+    "Karekod okundu.",
+    "İlaç: ÖRNEK İLAÇ 500 MG 20 TABLET.",
+    "İlaç grubu: ağrı kesici ve ateş düşürücü.",
+    "Karekod okundu ancak son kullanma tarihi okunamadı. Lütfen tekrar deneyin."
+   ]
+  },
+  {
+   "raws": [
+    "010869123456789017270231"
+   ],
+   "parsed": [
+    {
+     "fields": {
+      "01": "08691234567890",
+      "17": "270231"
+     },
+     "error": null,
+     "gtin": "08691234567890"
+    }
+   ],
+   "status": "no_date",
+   "messages": [
+    "Karekod okundu.",
+    "İlaç: ÖRNEK İLAÇ 500 MG 20 TABLET.",
+    "İlaç grubu: ağrı kesici ve ateş düşürücü.",
+    "Karekod okundu ancak son kullanma tarihi okunamadı. Lütfen tekrar deneyin."
+   ]
+  },
+  {
+   "raws": [
+    "010869123456789021ABC"
+   ],
+   "parsed": [
+    {
+     "fields": {
+      "01": "08691234567890",
+      "21": "ABC"
+     },
+     "error": null,
+     "gtin": "08691234567890"
+    }
+   ],
+   "status": "no_date",
+   "messages": [
+    "Karekod okundu.",
+    "İlaç: ÖRNEK İLAÇ 500 MG 20 TABLET.",
+    "İlaç grubu: ağrı kesici ve ateş düşürücü.",
+    "Karekod okundu ancak son kullanma tarihi okunamadı. Lütfen tekrar deneyin."
+   ]
+  },
+  {
+   "raws": [
+    "https://ornek.com"
+   ],
+   "parsed": [
+    {
+     "fields": {},
+     "error": "unknown_ai_at_0",
+     "gtin": null
+    }
+   ],
+   "status": "not_medicine",
+   "messages": [
+    "Bir karekod bulundu ancak ilaç karekodu olarak okunamadı. Lütfen tekrar deneyin."
+   ]
+  },
+  {
+   "raws": [],
+   "parsed": [],
+   "status": "not_found",
+   "messages": [
+    "Karekod bulunamadı. Kutuyu yavaşça çevirerek karekodu kameraya gösterin."
+   ]
+  },
+  {
+   "raws": [
+    "010869123456789017270831",
+    "010869999999999417290101"
+   ],
+   "parsed": [
+    {
+     "fields": {
+      "01": "08691234567890",
+      "17": "270831"
+     },
+     "error": null,
+     "gtin": "08691234567890"
+    },
+    {
+     "fields": {
+      "01": "08699999999994",
+      "17": "290101"
+     },
+     "error": null,
+     "gtin": "08699999999994"
+    }
+   ],
+   "status": "not_medicine",
+   "messages": [
+    "Görüntüde birden fazla ilaç karekodu var. Lütfen tek bir kutuyu gösterin."
+   ]
+  },
+  {
+   "raws": [
+    "010869123456789017270831",
+    "(01)08691234567890(17)270831"
+   ],
+   "parsed": [
+    {
+     "fields": {
+      "01": "08691234567890",
+      "17": "270831"
+     },
+     "error": null,
+     "gtin": "08691234567890"
+    },
+    {
+     "fields": {
+      "01": "08691234567890",
+      "17": "270831"
+     },
+     "error": null,
+     "gtin": "08691234567890"
+    }
+   ],
+   "status": "ok",
+   "messages": [
+    "Karekod okundu.",
+    "İlaç: ÖRNEK İLAÇ 500 MG 20 TABLET.",
+    "İlaç grubu: ağrı kesici ve ateş düşürücü.",
+    "Son kullanma tarihi 31 Ağustos 2027.",
+    "Tarih henüz geçmemiştir."
+   ]
+  },
+  {
+   "raws": [
+    "010869999999999417290101\u001d10ŞEKER7"
+   ],
+   "parsed": [
+    {
+     "fields": {
+      "01": "08699999999994",
+      "17": "290101",
+      "10": "ŞEKER7"
+     },
+     "error": null,
+     "gtin": "08699999999994"
+    }
+   ],
+   "status": "ok",
+   "messages": [
+    "Karekod okundu.",
+    "İlaç adı listede bulunamadı.",
+    "Son kullanma tarihi 1 Ocak 2029.",
+    "Tarih henüz geçmemiştir.",
+    "Parti numarası Ş E K E R 7."
+   ]
+  },
+  {
+   "raws": [
+    "010869123456789017991231"
+   ],
+   "parsed": [
+    {
+     "fields": {
+      "01": "08691234567890",
+      "17": "991231"
+     },
+     "error": null,
+     "gtin": "08691234567890"
+    }
+   ],
+   "status": "ok",
+   "messages": [
+    "Karekod okundu.",
+    "İlaç: ÖRNEK İLAÇ 500 MG 20 TABLET.",
+    "İlaç grubu: ağrı kesici ve ateş düşürücü.",
+    "Dikkat! Bu ilacın son kullanma tarihi geçmiş.",
+    "Son kullanma tarihi 31 Aralık 1999."
+   ]
+  },
+  {
+   "raws": [
+    "010869123456789017750101"
+   ],
+   "parsed": [
+    {
+     "fields": {
+      "01": "08691234567890",
+      "17": "750101"
+     },
+     "error": null,
+     "gtin": "08691234567890"
+    }
+   ],
+   "status": "ok",
+   "messages": [
+    "Karekod okundu.",
+    "İlaç: ÖRNEK İLAÇ 500 MG 20 TABLET.",
+    "İlaç grubu: ağrı kesici ve ateş düşürücü.",
+    "Son kullanma tarihi 1 Ocak 2075.",
+    "Tarih henüz geçmemiştir."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "ilac": {
+  "n": 18,
+  "zxing_herhangi_kod": 2,
+  "zxing_datamatrix": 1,
+  "yolo_kutu": 16,
+  "yolo_karekod": 4,
+  "zxing_ms": 14.1,
+  "yolo_ms": 30.9
+ },
+ "ilac_degil": {
+  "n": 62,
+  "zxing_herhangi_kod": 6,
+  "zxing_datamatrix": 0,
+  "yolo_kutu": 11,
+  "yolo_karekod": 3,
+  "zxing_ms": 14.9,
+  "yolo_ms": 25.1
+ }
+}

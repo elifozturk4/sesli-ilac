@@ -1,0 +1,4 @@
+{"model": "v6 birlesik.onnx", "esik": 0.4, "tarih": "2026-12-25",
+ "benim_test_test2": {"goruntu": 91, "ort_fark_255": 0.88, "karar_degisen": 0, "bulunan_egitim": "21/29", "bulunan_uygulama": "21/29", "yanlis_alarm_egitim": "10/62", "yanlis_alarm_uygulama": "10/62"},
+ "kutu_test": {"goruntu": 159, "ort_fark_255": 3.87, "karar_degisen": 1, "bulunan_egitim": "145/159", "bulunan_uygulama": "144/159", "mAP50_egitim": 0.949, "mAP50_uygulama": 0.945},
+ "karekod_test": {"goruntu": 297, "ort_fark_255": 2.72, "karar_degisen": 4, "bulunan_egitim": "206/212", "bulunan_uygulama": "206/212", "yanlis_alarm_egitim": "3/85", "yanlis_alarm_uygulama": "4/85", "mAP50_egitim": 0.971, "mAP50_uygulama": 0.971}}

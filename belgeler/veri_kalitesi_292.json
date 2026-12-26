@@ -1,0 +1,31 @@
+{
+ "boyutlar": {
+  "1280x960": 79,
+  "960x1280": 213
+ },
+ "tanim": "keskinlik: gri goruntude Laplace varyansi; parlaklik: gri ortalama; kontrast: gri standart sapma; karanlik/parlak: piksellerin yarisindan cogu <40 / >240",
+ "ilac": {
+  "n": 85,
+  "keskinlik_medyan": 179.6,
+  "keskinlik_p10": 59.5,
+  "parlaklik_medyan": 144.1,
+  "parlaklik_min": 109.3,
+  "parlaklik_max": 168.6,
+  "kontrast_medyan": 45.2,
+  "mb_medyan": 0.15,
+  "karanlik": 0,
+  "parlak": 0
+ },
+ "ilac_degil": {
+  "n": 207,
+  "keskinlik_medyan": 234.0,
+  "keskinlik_p10": 46.0,
+  "parlaklik_medyan": 146.7,
+  "parlaklik_min": 104.0,
+  "parlaklik_max": 169.1,
+  "kontrast_medyan": 45.1,
+  "mb_medyan": 0.16,
+  "karanlik": 0,
+  "parlak": 0
+ }
+}

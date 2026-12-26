@@ -1,0 +1,114 @@
+{
+  "ultralytics": "8.4.230",
+  "ayarlar": {
+    "imgsz": 416,
+    "epochs": 100,
+    "patience": 20,
+    "batch": 64,
+    "pseudo_conf": 0.6,
+    "seed": 42
+  },
+  "test": {
+    "ayri_kutu": {
+      "precision": 0.9192178616475647,
+      "recall": 0.9429824561403509,
+      "mAP50": 0.9601289967034289,
+      "mAP50_95": 0.7279830876541281
+    },
+    "ayri_karekod": {
+      "precision": 0.9988679347317267,
+      "recall": 0.9478260869565217,
+      "mAP50": 0.9669638547522442,
+      "mAP50_95": 0.8834250772114393
+    },
+    "birlesik_kutu_testi": {
+      "precision": 0.9396229944981254,
+      "recall": 0.9166666666666666,
+      "mAP50": 0.9671968279568994,
+      "mAP50_95": 0.736143015795113
+    },
+    "birlesik_karekod_testi": {
+      "precision": 0.9849567142626625,
+      "recall": 0.9521739130434783,
+      "mAP50": 0.9694167388191747,
+      "mAP50_95": 0.8569509091495474
+    },
+    "onceki_model_kutu_testi": {
+      "precision": 0.9369482995581969,
+      "recall": 0.9035087719298246,
+      "mAP50": 0.9537412467129733,
+      "mAP50_95": 0.7084066072458505
+    }
+  },
+  "sozde_etiket": {
+    "kutu_train_eklenen_karekod": 39,
+    "kutu_val_eklenen_karekod": 4,
+    "kutu_test_eklenen_karekod": 0,
+    "karekod_train_eklenen_kutu": 0,
+    "karekod_val_eklenen_kutu": 0,
+    "karekod_test_eklenen_kutu": 0
+  },
+  "yanlis_alarm": {
+    "olumsuz_orneksiz_kutu_modeli": {
+      "market": {
+        "goruntu": 75,
+        "esik_0.25": 43,
+        "esik_0.4": 32,
+        "esik_0.5": 23
+      },
+      "coco": {
+        "goruntu": 75,
+        "esik_0.25": 41,
+        "esik_0.4": 28,
+        "esik_0.5": 23
+      },
+      "kutular": {
+        "goruntu": 150,
+        "esik_0.25": 97,
+        "esik_0.4": 81,
+        "esik_0.5": 72
+      }
+    },
+    "yeni_model": {
+      "market": {
+        "goruntu": 75,
+        "esik_0.25": 0,
+        "esik_0.4": 0,
+        "esik_0.5": 0
+      },
+      "coco": {
+        "goruntu": 75,
+        "esik_0.25": 0,
+        "esik_0.4": 0,
+        "esik_0.5": 0
+      },
+      "kutular": {
+        "goruntu": 150,
+        "esik_0.25": 2,
+        "esik_0.4": 0,
+        "esik_0.5": 0
+      }
+    },
+    "uygulamadaki_onceki_model": {
+      "market": {
+        "goruntu": 75,
+        "esik_0.25": 11,
+        "esik_0.4": 6,
+        "esik_0.5": 3
+      },
+      "coco": {
+        "goruntu": 75,
+        "esik_0.25": 8,
+        "esik_0.4": 5,
+        "esik_0.5": 3
+      },
+      "kutular": {
+        "goruntu": 150,
+        "esik_0.25": 29,
+        "esik_0.4": 23,
+        "esik_0.5": 21
+      }
+    }
+  },
+  "tflite": "tamam (2.9 MB)"
+}

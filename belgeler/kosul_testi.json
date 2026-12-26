@@ -1,0 +1,108 @@
+{
+ "kosullar": {
+  "özgün": {
+   "bulunan": 21,
+   "ilac": 29,
+   "yanlis_alarm": 10,
+   "yok": 62
+  },
+  "ışık %50": {
+   "bulunan": 21,
+   "ilac": 29,
+   "yanlis_alarm": 9,
+   "yok": 62
+  },
+  "ışık %25": {
+   "bulunan": 18,
+   "ilac": 29,
+   "yanlis_alarm": 5,
+   "yok": 62
+  },
+  "ışık %10": {
+   "bulunan": 3,
+   "ilac": 29,
+   "yanlis_alarm": 0,
+   "yok": 62
+  },
+  "aşırı parlak %160": {
+   "bulunan": 18,
+   "ilac": 29,
+   "yanlis_alarm": 8,
+   "yok": 62
+  },
+  "bulanıklık σ=4": {
+   "bulunan": 20,
+   "ilac": 29,
+   "yanlis_alarm": 10,
+   "yok": 62
+  },
+  "bulanıklık σ=8": {
+   "bulunan": 12,
+   "ilac": 29,
+   "yanlis_alarm": 10,
+   "yok": 62
+  },
+  "bulanıklık σ=16": {
+   "bulunan": 8,
+   "ilac": 29,
+   "yanlis_alarm": 3,
+   "yok": 62
+  },
+  "ölçek %50 (uzak)": {
+   "bulunan": 20,
+   "ilac": 29,
+   "yanlis_alarm": 9,
+   "yok": 62
+  },
+  "ölçek %25 (çok uzak)": {
+   "bulunan": 5,
+   "ilac": 29,
+   "yanlis_alarm": 5,
+   "yok": 62
+  },
+  "dönme 15°": {
+   "bulunan": 22,
+   "ilac": 29,
+   "yanlis_alarm": 7,
+   "yok": 62
+  },
+  "dönme 45°": {
+   "bulunan": 7,
+   "ilac": 29,
+   "yanlis_alarm": 0,
+   "yok": 62
+  },
+  "dönme 90°": {
+   "bulunan": 9,
+   "ilac": 29,
+   "yanlis_alarm": 13,
+   "yok": 62
+  },
+  "kutunun %25'i kapalı": {
+   "bulunan": 21,
+   "ilac": 29,
+   "yanlis_alarm": 10,
+   "yok": 62
+  },
+  "kutunun %50'si kapalı": {
+   "bulunan": 22,
+   "ilac": 29,
+   "yanlis_alarm": 10,
+   "yok": 62
+  }
+ },
+ "ozgun_fotograflar": {
+  "keskin": {
+   "bulunan": 174.173,
+   "kacan": 378.323
+  },
+  "parlak": {
+   "bulunan": 143.494,
+   "kacan": 133.658
+  },
+  "alan": {
+   "bulunan": 0.096,
+   "kacan": 0.122
+  }
+ }
+}

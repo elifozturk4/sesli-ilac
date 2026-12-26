@@ -1,0 +1,18 @@
+{
+ "ilac": {
+  "n": 18,
+  "opencv_kutu": 0,
+  "opencv_qr_yeri": 3,
+  "zxing_kod_yeri": 2,
+  "kutu_ms": 3.3,
+  "qr_ms": 24.7
+ },
+ "ilac_degil": {
+  "n": 62,
+  "opencv_kutu": 12,
+  "opencv_qr_yeri": 5,
+  "zxing_kod_yeri": 6,
+  "kutu_ms": 2.2,
+  "qr_ms": 25.8
+ }
+}
